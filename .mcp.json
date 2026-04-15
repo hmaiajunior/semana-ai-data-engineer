@@ -1,0 +1,24 @@
+{
+  "mcpServers": {
+    "postgres": {
+      "type": "stdio",
+      "command": "/home/henrique/.pyenv/versions/3.12.1/bin/mcp-server-postgresql",
+      "env": {
+        "PG_HOST": "localhost",
+        "PG_PORT": "5432",
+        "PG_USER": "shopagent",
+        "PG_PASSWORD": "shopagent",
+        "PG_DATABASE": "shopagent"
+      }
+    },
+    "qdrant": {
+      "type": "stdio",
+      "command": "/home/henrique/.pyenv/versions/3.12.1/bin/uvx",
+      "args": ["mcp-server-qdrant"],
+      "env": {
+        "QDRANT_URL": "http://localhost:6333",
+        "COLLECTION_NAME": "shopagent_reviews"
+      }
+    }
+  }
+}
