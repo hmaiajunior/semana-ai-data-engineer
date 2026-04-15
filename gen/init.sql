@@ -20,8 +20,8 @@ CREATE TABLE IF NOT EXISTS products (
 
 CREATE TABLE IF NOT EXISTS orders (
     order_id    UUID PRIMARY KEY,
-    customer_id UUID REFERENCES customers(customer_id),
-    product_id  UUID REFERENCES products(product_id),
+    customer_id UUID,
+    product_id  UUID,
     qty         INTEGER      CHECK (qty BETWEEN 1 AND 10),
     total       DECIMAL(10,2) CHECK (total >= 0),
     status      VARCHAR(20)  CHECK (status IN ('delivered', 'shipped', 'processing', 'cancelled')),

@@ -1,0 +1,7 @@
+# Dados gerados pelo ShadowTraffic
+data/reviews/*.json
+data/reviews/*.jsonl
+
+# Credenciais
+.env
+license.env
